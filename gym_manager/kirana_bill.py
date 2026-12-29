@@ -1,3 +1,4 @@
+print("1***************************************")
 '''
 1. <p>Write 'kirana_bill.py' that asks for the customer name, item name, quantity and price per unit using input(), stores each answer in a variable, and prints them
 back as one sentence with an f-string, such as: Priya bought 3 x Toor Dal at ₹142.50. Constraint: Do not do any arithmetic yet.</p>
@@ -19,7 +20,7 @@ Enter price per unit: 142.50
 Priya bought 3 x Toor Dal at ₹142.50.
 '''
 
-print("1***************************************")
+print("2***************************************")
 
 '''
 2. <p>Extend 'kirana_bill.py' to convert the quantity with `int()` and the price with `float()` straight after input, then print each converted value with its `type()`,
@@ -51,7 +52,7 @@ Avni bought 2 x Pasta at ₹100.0.
 2 units
 '''
 
-print("2******************************************")
+print("3******************************************")
 
 '''
 3. <p>Add a bill row to 'kirana_bill.py' using f-string format specifiers: item name left-aligned in 15 characters, quantity right-aligned in 5, and price right-aligned
@@ -87,7 +88,7 @@ Item             Qty     Price
 Pizza              7   9879.32
 '''
 
-print("3******************************************")
+print("4******************************************")
 
 '''
 4. <p>Finish 'kirana_bill.py' by printing a shop header that uses escape characters: the shop name inside double quotes, columns separated by `\t`, a blank line made
@@ -128,7 +129,7 @@ Item             Qty     Price
 Mexican            3     98.34
 '''
 
-print("4****************************************")
+print("5****************************************")
 
 '''
 5. <p>Replace the fixed rate in 'kirana_bill.py' by asking for a category code: G for grocery (5% GST), S for snacks (12%) and H for household (18%). Choose the rate
@@ -180,7 +181,7 @@ Item             Qty     Price
 Kathyavadi         4    400.00
 '''
 
-print("5****************************************")
+print("6****************************************")
 
 '''
 6. <p>Add discount rules to 'kirana_bill.py' using comparison and logical operators: 5% off the amount when it is at least ₹1,000 and the customer is a member (Y/N),
@@ -256,7 +257,7 @@ GST (5%): 2.00
 Total: 42.00
 '''
 
-print("6****************************************")
+print("7****************************************")
 
 '''
 6. <p>Finish 'kirana_bill.py' with a nested if for delivery: ask whether home delivery is wanted (Y/N); add ₹20 only when the final bill is below ₹500, otherwise
@@ -333,7 +334,7 @@ Free delivery
 Final Bill: 1107.45
 '''
 
-print("7***********************************************")
+print("8***********************************************")
 
 '''
 8. <p>Extend 'kirana_bill.py' to calculate the line amount as quantity times price and the GST amount as 5% of it using `*` and `/`, then print amount, GST and total
